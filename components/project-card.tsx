@@ -2,8 +2,9 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { ExternalLink, Github } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { GithubIcon } from "@/components/icons";
 
 interface ProjectCardProps {
   id: number;
@@ -83,7 +84,7 @@ export function ProjectCard({
                 rel="noopener noreferrer"
                 className="text-[#dae6d0] label-caps text-[10px] flex items-center gap-2 hover:text-[#39ff14] transition-colors"
               >
-                {tc("code")} <Github className="w-3 h-3" />
+                {tc("code")} <GithubIcon className="w-3 h-3" />
               </a>
             )}
           </div>

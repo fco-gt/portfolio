@@ -13,13 +13,14 @@
     "projects": "Proyectos",
     "contact": "Contacto",
     "hire": "Contrátame",
+    "hireUnavailable": "Actualmente trabajando — no disponible para contratación",
     "localeSwitcher": "Idioma"
   },
   "hero": {
-    "title": "Desarrollador Full Stack (Orientado a Backend — Node.js · TypeScript · Golang)",
+    "title": "Ingeniero de Software (Orientado a Backend — Node.js · TypeScript · Golang)",
     "tagline": "Creando Experiencias Digitales <span class='text-neon italic'>Escalables</span>",
     "manifesto": "Sobre mi",
-    "bio": "Desarrollador Full Stack orientado a backend de alto rendimiento con <span class='text-on-surface font-semibold border-b border-neon/30'>Node.js</span>, <span class='text-on-surface font-semibold border-b border-neon/30'>TypeScript</span> y <span class='text-on-surface font-semibold border-b border-neon/30'>Golang</span>. Construyendo los cimientos invisibles de la web moderna.",
+    "bio": "Ingeniero de Software orientado a backend de alto rendimiento con <span class='text-on-surface font-semibold border-b border-neon/30'>Node.js</span>, <span class='text-on-surface font-semibold border-b border-neon/30'>TypeScript</span> y <span class='text-on-surface font-semibold border-b border-neon/30'>Golang</span>. Construyendo los cimientos invisibles de la web moderna.",
     "cta": "Ver mis proyectos",
     "download": "Descargar CV",
     "scroll": "Desplázate"
@@ -28,66 +29,7 @@
     "title": "Experiencia",
     "subtitle": "Mi trayectoria profesional",
     "heading": "Experiencia <span class='text-[#85967c] opacity-50'>Laboral</span>",
-    "achievements": "Logros Clave:",
-    "item1": {
-      "position": "Desarrollador Full Stack (Orientado a Backend)",
-      "period": "Ene 2026 — May 2026",
-      "location": "Santiago, Chile",
-      "description": "Participé en el diseño y desarrollo de un SaaS de gestión de ventas e inventario con Next.js, Supabase y PostgreSQL.",
-      "achievements": [
-        "Definí el stack inicial del producto priorizando velocidad de desarrollo, bajo costo operativo y mantenibilidad",
-        "Optimicé consultas y flujos de datos en PostgreSQL/Supabase, reduciendo tiempos de carga de ~3s a menos de 0.5s",
-        "Implementé autenticación JWT, protección de rutas y cookies seguras en Next.js",
-        "Integré Transbank OneClick Mall para suscripciones y automatización de pagos recurrentes"
-      ]
-    },
-    "item2": {
-      "position": "Desarrollador Web (Consultoría presencial)",
-      "period": "Sep 2025 — Oct 2025",
-      "location": "Auckland, Nueva Zelanda",
-      "description": "Consultoría presencial en Auckland — relevé requerimientos directamente con el equipo de TI y la dirección del cliente, operando completamente autónomo en inglés.",
-      "achievements": [
-        "Consultoría presencial en Auckland operando completamente autónomo en inglés con interacción directa con el cliente",
-        "Desarrollé mejoras de UI priorizando accesibilidad, logrando un incremento del 15% en interacción de usuarios",
-        "Optimicé el frontend alcanzando una mejora del 25% en Core Web Vitals y tiempos de carga de activos"
-      ]
-    },
-    "item3": {
-      "position": "Desarrollador Full Stack (Orientado a Backend)",
-      "period": "Jun 2025 — Ago 2025",
-      "location": "Santiago, Chile",
-      "description": "Diseñé e implementé un sistema de gestión y publicación de contenidos con Node.js, MongoDB y Astro.",
-      "achievements": [
-        "Diseñé APIs REST para consumo desacoplado desde un frontend en Astro",
-        "Integré Cloudinary para almacenamiento, transformación y entrega optimizada de imágenes",
-        "Implementé autenticación y control de acceso basado en JWT para operaciones administrativas",
-        "Configuré pipelines de despliegue automatizado con GitHub Actions para estandarizar CI/CD",
-        "Desarrollé el frontend en Astro alcanzando puntuaciones superiores a 90/100 en rendimiento y SEO técnico"
-      ]
-    },
-    "item4": {
-      "position": "Práctica Profesional — Desarrollo Web",
-      "period": "Feb 2025 — May 2025",
-      "location": "Santiago, Chile",
-      "description": "Participé en el mantenimiento y mejora de funcionalidades web existentes, colaborando en nuevas características y corrección de incidencias.",
-      "achievements": [
-        "Participé en el mantenimiento y mejora de funcionalidades web existentes, colaborando en nuevas características y corrección de incidencias",
-        "Integré APIs de terceros y webhooks para automatizar flujos internos y sincronización de datos entre servicios",
-        "Trabajé junto a equipos de diseño y marketing en la implementación de funcionalidades alineadas con requerimientos de producto y UX"
-      ]
-    },
-    "item5": {
-      "position": "Desarrollador Full Stack (Orientado a Backend)",
-      "period": "Sep 2024 — Ene 2025",
-      "location": "Santiago, Chile",
-      "description": "Implementé integraciones backend con la API REST de WooCommerce para sincronización de productos, pedidos y usuarios.",
-      "achievements": [
-        "Implementé integraciones backend con la API REST de WooCommerce para sincronización de productos, pedidos y usuarios entre servicios",
-        "Desarrollé endpoints protegidos con JWT para flujos de autenticación y autorización en integraciones internas",
-        "Optimicé procesos de sincronización usando paginación, batching y estrategias de retry para consistencia de datos",
-        "Configuré pipelines CI/CD para automatizar despliegues y reducir errores operacionales asociados a procesos manuales"
-      ]
-    }
+    "achievements": "Logros Clave:"
   },
   "about": {
     "label": "Sobre Mí",
@@ -95,7 +37,7 @@
     "coreStack": "Stack Principal",
     "currentFocus": "Enfoque Actual",
     "focusValue": "Sistemas Distribuidos &amp; Orquestación con IA",
-    "paragraph1": "Me llamo Francisco, aunque en el ecosistema dev me conocen como <span class='text-[#39ff14] font-semibold'>fco-gt</span>. Empecé a programar a los 15 años con <span class='text-[#dae6d0] font-semibold'>Node.js</span> y no he parado desde entonces. Hoy trabajo como <span class='text-[#dae6d0] font-semibold'>Desarrollador Full Stack</span> enfocado en Backend y Arquitectura de Sistemas.",
+    "paragraph1": "Me llamo Francisco, aunque en el ecosistema dev me conocen como <span class='text-[#39ff14] font-semibold'>fco-gt</span>. Empecé a programar a los 15 años con <span class='text-[#dae6d0] font-semibold'>Node.js</span> y no he parado desde entonces. Hoy trabajo como <span class='text-[#dae6d0] font-semibold'>Ingeniero de Software</span> enfocado en Backend y Arquitectura de Sistemas.",
     "paragraph2": "He trabajado en proyectos early-stage donde tuve la oportunidad de definir arquitecturas desde cero, tomar decisiones tecnológicas de diseño y optimizar APIs y bases de datos para escalar con cientos de miles de registros.",
     "paragraph3": "Trabajo principalmente con <span class='text-[#dae6d0] font-semibold'>Node.js</span> como mi stack principal, pero también tengo experiencia construyendo con <span class='text-[#dae6d0] font-semibold'>Golang</span> y frameworks de frontend como <span class='text-[#dae6d0] font-semibold'>Next.js</span>, React, y Tailwind CSS. También manejo bases de datos relacionales y NoSQL: MySQL, PostgreSQL, MongoDB y Redis."
   },
@@ -168,7 +110,7 @@
   "contact": {
     "title": "Trabajemos Juntos",
     "subtitle": "Siempre estoy interesado en escuchar sobre nuevos proyectos y oportunidades. ¡No dudes en contactarme!",
-    "available": "Disponible para Trabajar",
+    "available": "Trabajando Actualmente",
     "headline": "Construyamos algo <span class='text-[#39ff14]'>extraordinario</span>",
     "connect": "Conecta vía",
     "directEmail": "Correo Directo",
@@ -187,15 +129,15 @@
   },
   "footer": {
     "copyright": "Algunos derechos reservados.",
-    "title": "Desarrollador Full Stack (Node.js · TypeScript · Golang)"
+    "title": "Ingeniero de Software (Node.js · TypeScript · Golang)"
   },
   "metadata": {
-    "title": "Francisco Gutierrez — Desarrollador Full Stack (Node.js · TypeScript · Golang)",
-    "description": "Desarrollador Full Stack orientado a backend con Node.js, TypeScript y Golang. Construyo sistemas escalables y de alto rendimiento con arquitecturas modernas.",
-    "ogTitle": "Francisco Gutierrez — Desarrollador Full Stack (Node.js · TypeScript · Golang)",
-    "ogDescription": "Desarrollador Full Stack orientado a backend con Node.js, TypeScript y Golang. Construyo sistemas escalables y de alto rendimiento.",
+    "title": "Francisco Gutierrez — Ingeniero de Software (Node.js · TypeScript · Golang)",
+    "description": "Ingeniero de Software orientado a backend con Node.js, TypeScript y Golang. Construyo sistemas escalables y de alto rendimiento con arquitecturas modernas.",
+    "ogTitle": "Francisco Gutierrez — Ingeniero de Software (Node.js · TypeScript · Golang)",
+    "ogDescription": "Ingeniero de Software orientado a backend con Node.js, TypeScript y Golang. Construyo sistemas escalables y de alto rendimiento.",
     "ogSiteName": "Portafolio de Francisco Gutierrez",
-    "twitterTitle": "Francisco Gutierrez — Desarrollador Full Stack (Node.js · TypeScript · Golang)",
-    "twitterDescription": "Desarrollador Full Stack orientado a backend con Node.js, TypeScript y Golang. Construyo sistemas escalables y de alto rendimiento."
+    "twitterTitle": "Francisco Gutierrez — Ingeniero de Software (Node.js · TypeScript · Golang)",
+    "twitterDescription": "Ingeniero de Software orientado a backend con Node.js, TypeScript y Golang. Construyo sistemas escalables y de alto rendimiento."
   }
 }
