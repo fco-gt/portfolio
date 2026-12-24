@@ -1,11 +1,13 @@
 export { CICDIcon } from "./CICDIcon";
 export { DockerIcon } from "./DockerIcon";
 export { GinIcon } from "./GinIcon";
+export { GithubIcon } from "./GithubIcon";
 export { GolangIcon } from "./GolangIcon";
 export { NodeJsIcon } from "./NodeJsIcon";
 export { PostgreSQLIcon } from "./PostgreSQLIcon";
 export { PrismaIcon } from "./PrismaIcon";
 export { RabbitMQIcon } from "./RabbitMQIcon";
+export { LinkedinIcon } from "./LinkedinIcon";
 export { ReactIcon } from "./ReactIcon";
 export { RedisIcon } from "./RedisIcon";
 export { SecurityIcon } from "./SecurityIcon";

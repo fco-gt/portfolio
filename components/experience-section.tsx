@@ -1,6 +1,6 @@
 "use client";
 
-import { experience } from "@/data/profile";
+import { experience } from "@/data/experience";
 import { ExperienceItem } from "./experience-item";
 import { useTranslations } from "next-intl";
 export function ExperienceSection() {
@@ -21,15 +21,8 @@ export function ExperienceSection() {
 
       {/* Timeline Wrapper */}
       <div className="relative nn-timeline mb-24">
-        {experience.map((exp) => (
-          <ExperienceItem
-            key={exp.id}
-            id={exp.id}
-            company={exp.company}
-            technologies={exp.technologies}
-            location={exp.location}
-            modalities={exp.modalities}
-          />
+        {experience.map((entry) => (
+          <ExperienceItem key={entry.company} entry={entry} />
         ))}
       </div>
     </section>

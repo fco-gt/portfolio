@@ -3,8 +3,9 @@
 import type React from "react";
 import { useState, useCallback } from "react";
 import { motion } from "framer-motion";
-import { Mail, MapPin, Send, Github, Linkedin } from "lucide-react";
+import { Mail, MapPin, Send } from "lucide-react";
 import { profile } from "@/data/profile";
+import { GithubIcon, LinkedinIcon } from "@/components/icons";
 import { useTranslations } from "next-intl";
 
 const LIMITS = {
@@ -199,7 +200,7 @@ export function ContactForm() {
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-[#dae6d0] hover:text-[#39ff14] transition-all duration-300 group"
               >
-                <Github className="w-5 h-5 group-hover:scale-110 transition-transform" />
+                <GithubIcon className="w-5 h-5 group-hover:scale-110 transition-transform" />
                 <span className="label-caps text-[10px]">{common("github")}</span>
               </a>
               <a
@@ -208,7 +209,7 @@ export function ContactForm() {
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-[#dae6d0] hover:text-[#39ff14] transition-all duration-300 group"
               >
-                <Linkedin className="w-5 h-5 group-hover:scale-110 transition-transform" />
+                <LinkedinIcon className="w-5 h-5 group-hover:scale-110 transition-transform" />
                 <span className="label-caps text-[10px]">{common("linkedin")}</span>
               </a>
             </div>

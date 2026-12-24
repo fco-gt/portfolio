@@ -1,9 +1,10 @@
 "use client";
 
 import { motion, AnimatePresence } from "framer-motion";
-import { Github, Linkedin, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { useState } from "react";
 import { profile } from "@/data/profile";
+import { GithubIcon, LinkedinIcon } from "@/components/icons";
 import { fadeIn } from "@/utils/motion";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
@@ -85,7 +86,7 @@ export function Header() {
               ((e.currentTarget as HTMLElement).style.color = "#baccb0")
             }
           >
-            <Github className="w-5 h-5" />
+            <GithubIcon className="w-5 h-5" />
           </a>
 
           <a
@@ -102,16 +103,19 @@ export function Header() {
               ((e.currentTarget as HTMLElement).style.color = "#baccb0")
             }
           >
-            <Linkedin className="w-5 h-5" />
+            <LinkedinIcon className="w-5 h-5" />
           </a>
 
-          {/* Hire CTA — desktop */}
-          <Link
-            href="/#contact"
-            className="btn-neon label-caps px-5 py-2 rounded-sm hidden md:inline-flex items-center"
+          {/* Hire CTA — desktop (disabled while employed) */}
+          <button
+            type="button"
+            disabled
+            title={t("hireUnavailable")}
+            aria-label={t("hireUnavailable")}
+            className="btn-neon label-caps px-5 py-2 rounded-sm hidden md:inline-flex items-center disabled:opacity-40 disabled:cursor-not-allowed"
           >
             {t("hire")}
-          </Link>
+          </button>
 
           {/* Hamburger — mobile only */}
           <button
@@ -197,7 +201,7 @@ export function Header() {
                     aria-label={tc("github")}
                     onClick={closeMobile}
                   >
-                    <Github className="w-5 h-5" />
+                    <GithubIcon className="w-5 h-5" />
                   </a>
                   <a
                     href={profile.social.linkedin}
@@ -208,16 +212,18 @@ export function Header() {
                     aria-label={tc("linkedin")}
                     onClick={closeMobile}
                   >
-                    <Linkedin className="w-5 h-5" />
+                    <LinkedinIcon className="w-5 h-5" />
                   </a>
                   <div className="flex-1" />
-                  <Link
-                    href="/#contact"
-                    onClick={closeMobile}
-                    className="btn-neon label-caps px-6 py-2.5 rounded-sm text-xs"
+                  <button
+                    type="button"
+                    disabled
+                    title={t("hireUnavailable")}
+                    aria-label={t("hireUnavailable")}
+                    className="btn-neon label-caps px-6 py-2.5 rounded-sm text-xs disabled:opacity-40 disabled:cursor-not-allowed"
                   >
                     {t("hire")}
-                  </Link>
+                  </button>
                 </motion.div>
               </div>
             </motion.nav>
